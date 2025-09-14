@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap');
+
+:root {
+  --primary-color: #0070f3; /* Warna biru untuk elemen penting */
+  --secondary-color: #8c52ff; /* Warna ungu untuk elemen tambahan */
+  --text-color: #000000; /* Warna teks utama */
+  --background-color: #A2D2FF; /* Warna latar belakang */
+  --border-color: #000000; /* Warna border tebal */
+  --shadow-color: rgba(0, 0, 0, 0.8); /* Warna bayangan */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Quicksand', sans-serif; /* Rounded and modern font */
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.container {
+  border: 4px solid var(--border-color); /* Border tebal */
+  box-shadow: 8px 8px 0 var(--shadow-color); /* Bayangan kuat */
+  padding: 20px;
+  margin: 20px;
+}
+
+button {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--text-color);
+  background-color: var(--secondary-color);
+  border: 3px solid var(--border-color);
+  box-shadow: 6px 6px 0 var(--shadow-color);
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 10px 10px 0 var(--shadow-color);
+}

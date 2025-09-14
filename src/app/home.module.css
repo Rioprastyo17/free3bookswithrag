@@ -1,0 +1,149 @@
+/* Importing Google Font for modern rounded style */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 20px; /* Padding dasar */
+    text-align: center;
+    background-color: #A2D2FF;
+    border: 4px solid #000000;
+    box-shadow: 8px 8px 0px #000000;
+}
+
+.app-container {
+    font-family: 'Poppins', sans-serif;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.title {
+    font-size: 6rem; /* Ukuran untuk layar besar (default) */
+    font-weight: bold;
+    color: #FFFFFF;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 4px solid #FFFFFF;
+    animation: typing 3s steps(30, end), blink 0.5s step-end infinite;
+    text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.8);
+    margin-bottom: 0.1rem;
+}
+
+.motto {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #000000;
+    overflow: hidden;
+    margin-top:0.1rem;
+}
+
+.description {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 600px; /* Lebar maksimal di layar besar */
+    width: 90%; /* Gunakan lebar relatif */
+    color: #333333;
+    background: #FFFFFF;
+    padding: 10px;
+    border: 2px solid #000000;
+    box-shadow: 4px 4px 0px #000000;
+    margin-top: 20px; /* Tambah jarak dari motto */
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000000;
+    background-color: #FFFFFF;
+    border: 2px solid #000000;
+    border-radius: 50px;
+    box-shadow: 4px 4px 0px #000000;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-top: 20px; /* Tambah jarak dari deskripsi */
+}
+
+.button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000000;
+}
+
+.footer {
+    margin-top: 2rem;
+    font-size: 1rem;
+    color: #000000;
+    background: #FFFFFF;
+    padding: 10px;
+    border: 2px solid #000000;
+    box-shadow: 4px 4px 0px #000000;
+    text-align: center;
+    width: 90%; /* Gunakan lebar relatif */
+    max-width: 600px; /* Samakan dengan deskripsi */
+}
+
+/* =========================================== */
+/* == MEDIA QUERIES UNTUK TAMPILAN RESPONSIVE == */
+/* =========================================== */
+
+/* Untuk layar Tablet (lebar maksimal 768px) */
+@media (max-width: 768px) {
+    .title {
+        font-size: 4rem; /* Kecilkan font judul */
+    }
+
+    .motto {
+        font-size: 1.1rem; /* Kecilkan font motto */
+    }
+
+    .description, .footer {
+        width: 90%; /* Pastikan lebar tetap relatif */
+    }
+}
+
+/* Untuk layar Ponsel (lebar maksimal 480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px; /* Kurangi padding di container */
+        margin: 10px; /* Kurangi margin di container */
+        box-shadow: 5px 5px 0px #000000; /* Kurangi bayangan */
+    }
+
+    .title {
+        font-size: 2.8rem; /* Kecilkan lagi font judul agar pas */
+        animation: none; /* Hapus animasi typing di mobile agar lebih cepat */
+        border-right: none; /* Hapus kursor typing */
+        white-space: normal; /* Izinkan teks untuk wrap jika perlu */
+    }
+
+    .motto {
+        font-size: 1rem;
+    }
+
+    .description {
+        font-size: 0.9rem; /* Kecilkan font deskripsi */
+    }
+
+    .button {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.9rem;
+    }
+
+    .footer {
+        font-size: 0.8rem;
+    }
+}

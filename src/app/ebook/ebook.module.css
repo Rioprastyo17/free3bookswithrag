@@ -1,0 +1,90 @@
+/* Container untuk seluruh halaman */
+.container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #A2D2FF; /* Match homepage background */
+  border: 4px solid #000000; /* Bold black border */
+  box-shadow: 8px 8px 0px #000000; /* Strong shadow */
+}
+
+/* Judul halaman */
+.title {
+  font-size: 3rem; /* Enlarged font size */
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #FFFFFF; /* White text for contrast */
+  text-shadow: 4px 4px 0px #000000; /* Add shadow for depth */
+}
+
+/* Container untuk input pencarian */
+.searchContainer {
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 600px;
+  border: 3px solid #000000; /* Bold border */
+  box-shadow: 6px 6px 0px #000000; /* Strong shadow */
+  padding: 1rem;
+  background-color: #FFFFFF; /* White background */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem; /* Add spacing between elements */
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 2px solid #000000; /* Bold black border */
+  border-radius: 5px;
+  outline: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  flex: 1; /* Allow input to take up available space */
+}
+
+.searchInput:focus {
+  border-color: #BDE0FE; /* Bright yellow border on focus */
+  box-shadow: 4px 4px 0px #000000; /* Strong shadow */
+  transform: translate(-2px, -2px); /* Subtle hover effect */
+}
+
+.searchButton {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #FFFFFF; /* White text */
+  background-color: #000000; /* Black background */
+  border: 2px solid #000000; /* Bold black border */
+  border-radius: 5px; /* Rounded corners */
+  box-shadow: 4px 4px 0px #000000; /* Strong shadow */
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchButton:hover {
+  transform: translate(-2px, -2px); /* Subtle hover effect */
+  box-shadow: 6px 6px 0px #000000; /* Enhanced shadow on hover */
+}
+
+/* Container untuk daftar buku */
+.grouper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 books per row */
+  gap: 2rem; /* Consistent spacing */
+  width: 100%;
+  max-width: 1200px;
+  background-color: #A2D2FF; /* White background */
+  border: 4px solid #000000; /* Bold black border */
+  box-shadow: 8px 8px 0px #000000; /* Strong shadow */
+  padding: 2rem;
+}
+
+/* Pesan jika tidak ada hasil */
+.noResults {
+  font-size: 1.2rem;
+  color: #888888;
+  text-align: center;
+  margin-top: 2rem;
+}

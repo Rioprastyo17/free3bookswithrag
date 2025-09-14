@@ -1,0 +1,127 @@
+/* Updated header styles to match neobrutalism aesthetic */
+.header {
+    display: flex;
+    justify-content: space-between; /* Space out logo and navigation */
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: #A2D2FF; /* Match homepage background */
+    border: 4px solid #000000; /* Bold black border */
+    box-shadow: 8px 8px 0px #000000; /* Strong shadow */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 60px; /* Increased height for better visibility */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto; /* Push the logo to the left */
+}
+
+/* Adjusted logo size */
+.logo img {
+    width: 60px; /* Set logo width */
+    height: 60px; /* Set logo height */
+}
+
+/* Updated navigation styles with shadow and white background */
+.nav {
+    background-color: #FFFFFF; /* White background */
+    border: 2px solid #000000; /* Black border */
+    box-shadow: 4px 4px 0px #000000; /* Shadow for depth */
+    padding: 0.5rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navList {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navList li {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #000000; /* Black text */
+    position: relative;
+}
+
+.navList li a {
+    text-decoration: none;
+    color: #000000; /* Black text */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navList li a:hover {
+    color: #BDE0FE; /* Bright yellow on hover */
+    transform: scale(1.1); /* Slightly larger on hover */
+}
+
+.navList li::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 3px; /* Thicker underline */
+    background: #BDE0FE; /* Match hover color */
+    transition: width 0.3s ease;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+}
+
+.navList li:hover::after {
+    width: 100%;
+}
+
+/* =========================================== */
+/* == MEDIA QUERIES UNTUK TAMPILAN RESPONSIVE == */
+/* =========================================== */
+
+/* Untuk layar Tablet & Ponsel (lebar maksimal 768px) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; /* Susun logo dan nav secara vertikal */
+        height: auto; /* Biarkan tinggi header menyesuaikan konten */
+        padding: 1rem; /* Tambah padding vertikal */
+        gap: 1rem; /* Beri jarak antara logo dan nav */
+    }
+
+    .logo {
+        margin-right: 0; /* Hapus margin agar bisa di tengah */
+    }
+
+    .navList {
+        gap: 1rem; /* Kurangi jarak antar menu */
+        justify-content: center; /* Posisikan menu di tengah */
+        flex-wrap: wrap; /* Izinkan menu untuk pindah baris jika tidak muat */
+    }
+
+    .navList li {
+        font-size: 0.9rem; /* Kecilkan sedikit font menu */
+    }
+}
+
+/* Untuk layar Ponsel (lebar maksimal 480px) */
+@media (max-width: 480px) {
+    .header {
+        box-shadow: 5px 5px 0px #000000; /* Kurangi bayangan */
+    }
+
+    .logo img {
+        width: 50px; /* Kecilkan logo */
+        height: 50px;
+    }
+
+    .nav {
+        padding: 0.3rem 0.8rem; /* Kurangi padding navigasi */
+    }
+
+    .navList {
+        gap: 0.8rem; /* Perkecil lagi jarak antar menu */
+    }
+}
